@@ -20,7 +20,7 @@
 import { isPornographic } from './content-filter';
 import { toSlug } from './slug';
 import { tvmazeFetch } from './tvmaze-client';
-import { ServerCache, ONE_HOUR } from '@/ai/services/cache';
+import { ServerCache, ONE_HOUR } from '@/lib/cache';
 import type { MediaItem } from './media';
 import { isAnime } from './media-classify';
 

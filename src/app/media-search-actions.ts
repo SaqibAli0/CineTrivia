@@ -4,7 +4,7 @@ import { tmdbFetch, TMDBUnreachableError } from '@/lib/tmdb-client';
 import { isPornographic } from '@/lib/content-filter';
 import { tmdbMovieToMediaItem } from '@/lib/media';
 import { searchShows } from '@/lib/tvmaze';
-import { ServerCache, ONE_HOUR } from '@/ai/services/cache';
+import { ServerCache, ONE_HOUR } from '@/lib/cache';
 import type { TMDBMovie } from '@/lib/tmdb';
 import type { MediaItem } from '@/lib/media';
 import {

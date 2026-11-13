@@ -1,0 +1,12 @@
+# Runtime dependencies for the CineTrivia AI service.
+# Install:  py -m venv .venv && .venv/Scripts/pip install -r requirements.txt
+fastapi>=0.115
+# Note: no `[standard]` extras — they pull PyYAML/watchfiles, which have no
+# wheel for the newest CPython and fail to build without a C toolchain. Plain
+# uvicorn serves this service fine (no websockets, no --reload watcher).
+uvicorn>=0.30
+google-genai>=1.0
+pydantic>=2.7
+httpx>=0.27
+python-dotenv>=1.0
+cachetools>=5.3

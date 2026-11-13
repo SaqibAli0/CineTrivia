@@ -18,7 +18,7 @@ import { getPosterUrl, getGenreLabel, type TMDBMovie } from './tmdb';
 import { tmdbFetch } from './tmdb-client';
 import { toSlug } from './slug';
 import { isPornographic } from './content-filter';
-import { ServerCache, ONE_HOUR } from '@/ai/services/cache';
+import { ServerCache, ONE_HOUR } from '@/lib/cache';
 import { TMDB_ANIMATION_GENRE, tmdbMovieToMediaItem, type MediaItem } from './media';
 import type { SimilarMovie, WatchProvider, MovieTrailer } from './tmdb-details';
 

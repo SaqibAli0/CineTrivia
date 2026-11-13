@@ -39,6 +39,14 @@ next-env.d.ts
 
 .genkit/*
 .env*
+# The AI service ships a key-free template (the `.env*` rule would hide it).
+!ai-service/.env.example
+
+# python ai service
+ai-service/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
 
 # firebase
 firebase-debug.log

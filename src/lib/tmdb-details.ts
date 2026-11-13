@@ -9,7 +9,7 @@ import { TMDBMovie, getPosterUrl, getGenreLabel } from './tmdb';
 import { toSlug } from './slug';
 import { isPornographic } from './content-filter';
 import { tmdbFetch } from './tmdb-client';
-import { ServerCache, ONE_HOUR } from '@/ai/services/cache';
+import { ServerCache, ONE_HOUR } from '@/lib/cache';
 
 /**
  * In-process caches so each movie's slow network fetch happens at most once,

@@ -4,7 +4,7 @@ import { toMovie, type Movie } from '@/lib/movies';
 import { type TMDBMovie } from '@/lib/tmdb';
 import { isPornographic } from '@/lib/content-filter';
 import { tmdbFetch, TMDBUnreachableError } from '@/lib/tmdb-client';
-import { ServerCache, ONE_HOUR } from '@/ai/services/cache';
+import { ServerCache, ONE_HOUR } from '@/lib/cache';
 import {
   MIN_QUERY_LENGTH,
   MAX_SEARCH_PAGE,
